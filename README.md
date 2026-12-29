@@ -52,10 +52,15 @@
 - 🕸️ **[ScrapeDesk](https://pypi.org/project/scrapedesk/)** — Python web-scraping package published on PyPI (co-author)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ZainabWasim-040&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="ZainabWasim-040 top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ZainabWasim-040&theme=tokyonight" alt="ZainabWasim-040 GitHub profile details" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ZainabWasim-040&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="ZainabWasim-040 GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ZainabWasim-040&theme=tokyonight" alt="ZainabWasim-040 repositories per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ZainabWasim-040&theme=tokyonight" alt="ZainabWasim-040 most commit language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZainabWasim-040&theme=tokyonight" alt="ZainabWasim-040 GitHub stats" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=ZainabWasim-040&theme=tokyonight&hide_border=true" alt="ZainabWasim-040 GitHub streak" />
 </p>
